@@ -1,0 +1,362 @@
+@import url('https://fonts.googleapis.com/css2?family=Azeret+Mono:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* share item start */
+.text-aling {
+    text-align: center;
+
+}
+body{
+background: rgba(255, 255, 255, 1);;
+}
+
+.h3-common-title {
+    color: rgba(13, 19, 33, 1);
+    font-family: Azeret Mono;
+    font-size: 32px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.main-title-description-common {
+    color: rgba(13, 19, 33, 1);
+    font-family: Azeret Mono;
+    font-size: 16px;
+    font-weight: 400;
+    text-align: center;
+}
+
+/* share item end */
+
+/* header-section */
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 150px 45px 150px;
+}
+
+.header-name {
+    color: rgba(13, 19, 33, 1);
+    font-family: Azeret Mono;
+    font-size: 28px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.header-download-cv {
+    padding: 17px 23px;
+    font-family: Azeret Mono;
+    font-size: 20px;
+    font-weight: 600;
+    box-sizing: border-box;
+    border-radius: 8px;
+    opacity: 0.8;
+    cursor: pointer;
+
+
+}
+
+.hero-section {
+    background-image: url('./B10A1-Challenge-Begins/assets/Hero-bg.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero-img {
+    display: block;
+    margin: 0px auto;
+}
+
+.hero-title {
+    color: rgba(13, 19, 33, 1);
+    font-family: Azeret Mono;
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 68px;
+    margin-top: 32px;
+    margin-bottom: 24px;
+
+}
+
+.heading-description {
+    color: rgba(13, 19, 33, 1);
+    font-family: Azeret Mono;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.hero-btn-container {
+    display: flex;
+    justify-content: center;
+    padding: 21px 24px 21px 24px;
+    margin: 32px 45px;
+
+}
+
+.hero-btn {
+    padding: 21px 24px 21px 24px;
+    background: rgba(13, 19, 33, 1);
+    color: rgba(255, 255, 255, 1);
+    font-family: Azeret Mono;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* main-section start */
+.main {
+    max-width: 1140px;
+    margin: 0 auto;
+    border-radius: 16px;
+    background: rgba(13, 19, 33, 0.02);
+    margin-top: 74px;
+    margin-bottom: 15px;
+
+
+
+}
+
+.why-web-section {
+    padding: 35px 97px;
+}
+
+.main-title-description {
+    margin-top: 24px;
+    margin-bottom: 48px;
+}
+
+.why-web-one-section {
+    display: flex;
+    justify-content: space-between;
+    border-radius: 16px;
+    background: linear-gradient(90.00deg, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0) 100%);
+    padding: 48px;
+    /* margin-bottom: 32px; */
+    border: 0.1px solid rgb(238, 231, 231);
+}
+
+.h4-title {
+    color: rgba(13, 19, 33, 0.7);
+    font-family: Azeret Mono;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 36px;
+
+}
+
+.h4-title-description {
+    color: rgba(13, 19, 33, 1);
+
+    font-family: Azeret Mono;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.why-section-two {
+    display: flex;
+    justify-content: space-between;
+    padding: 48px;
+    border-radius: 16px;
+    background: linear-gradient(90.00deg, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0) 100%);
+    border: 0.1px solid rgb(238, 231, 231);
+
+    /* margin-bottom: 32px; */
+
+
+
+}
+
+.why-section-three {
+    display: flex;
+    justify-content: space-between;
+    padding: 48px;
+    background: linear-gradient(90.00deg, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0) 100%);
+    border: 0.1px solid rgb(238, 231, 231);
+    border-radius: 16px;
+}
+
+.learn-more-btn {
+    display: block;
+    padding: 12px 25px;
+    margin-top: 20px;
+    cursor: pointer;
+    background: transparent;
+    border-radius: 5px;
+    border-width: 0.5px;
+    border: 1px solid rgb(176, 168, 168);
+}
+
+/* My Inspiration-section start */
+.My-inspiration-section {
+    margin-top: 90px;
+    margin-bottom: 24px;
+
+}
+
+.inspiration-title {
+    margin-bottom: 24px;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+}
+
+.iframe {
+    padding: 32px;
+    border-radius: 40px;
+}
+
+/* My Current Target start */
+.my-current-target {
+    margin: 150px 150px 0px 150px;
+}
+
+.my-current-target-heading {
+    text-align: center;
+}
+
+.current-target-skill {
+    margin-top: 88px;
+    display: flex;
+    justify-content: center;
+
+    gap: 10px;
+}
+
+.skill-html {
+    border-radius: 16px;
+    background: rgba(255, 76, 30, 0.05);
+    padding: 40px;
+}
+
+.skill-css {
+    border-radius: 16px;
+    background: rgba(0, 76, 232, 0.05);
+    padding: 40px;
+}
+
+.skill-java-script {
+    padding: 40px;
+    border-radius: 16px;
+    background: rgba(255, 223, 0, 0.05);
+    
+}
+
+.ankor-desing {
+    color: rgba(13, 19, 33, 1);
+    font-family: Azeret Mono;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration-line: underline;
+    cursor: pointer;
+
+}
+
+.skill-description {
+    margin: 15px 0px 15px 0px;
+}
+
+/* text-target */
+.my-next-plan {
+    margin-top: 111px;
+    margin-bottom: 38px;
+    word-wrap: normal;
+}
+
+.common-flex {
+    display: flex;
+    gap: 28px;
+    border: 1px solid rgb(202, 190, 190);
+    margin: 25px 150px 0px 150px;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+/* footer start */
+.footer {
+    max-height: 313px;
+    margin: 0px 350px 100px 350px;
+    align-items: center;
+    background-image: url('./B10A1-Challenge-Begins/assets/handshake.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    color: white;
+    height: 100%;
+    padding: 64px 48px;
+    border-radius: 16px;
+    background:rgba(13, 19, 33, 0.15) rgba(0, 0, 0, 0.2) rgba(13, 19, 33, 0.4) rgba(13, 19, 33, 1) rgba(255, 255, 255, 1);
+}
+
+.need-support {
+    color: rgba(255, 255, 255, 1);
+    font-family: Azeret Mono;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 36px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.need-support-description {
+    color: rgba(255, 255, 255, 1);
+    font-family: Azeret Mono;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    letter-spacing: 0%;
+    text-align: center;
+    opacity: 0.7;
+
+}
+
+.footer-btn {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.suggest-me-btn {
+    padding: 19px 20px;
+    width: 548px;
+    box-sizing: border-box;
+    border: 1px solid rgba(13, 19, 33, 0.15);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 1);
+}
+
+.submit-btn {
+    padding: 17px 20px;
+    color: rgba(13, 19, 33, 1);
+    font-family: Azeret Mono;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 23px;
+    letter-spacing: 0%;
+    text-align: center;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.social-icon{
+    margin: 0px 350px 0px 350px;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    background-color: rgb(245, 247, 247);
+    padding: 20px;
+    cursor: pointer;
+}
